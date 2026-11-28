@@ -1,0 +1,16 @@
+{
+	"name": "netflix-adf-hridoy",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "canadacentral",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "750b384f-2e44-4f13-a281-74a933cadbb0",
+		"tenantId": "96cec2b2-bc7c-49af-bb85-b8c14d46a1a1"
+	}
+}
